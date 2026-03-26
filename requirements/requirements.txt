@@ -4,6 +4,8 @@
 #
 #    pip-compile --output-file=requirements/requirements.txt requirements/requirements.in
 #
+annotated-doc==0.0.4
+    # via typer
 annotated-types==0.7.0
     # via pydantic
 anyio==4.13.0
@@ -14,46 +16,142 @@ certifi==2026.2.25
     # via
     #   httpcore
     #   httpx
+    #   requests
+cffi==2.0.0
+    # via soundfile
+charset-normalizer==3.4.6
+    # via requests
+click==8.3.1
+    # via typer
+coloredlogs==15.0.1
+    # via onnxruntime
 distro==1.9.0
     # via openai
+elevenlabs==2.40.0
+    # via -r requirements/requirements.in
+filelock==3.25.2
+    # via huggingface-hub
+fire==0.7.1
+    # via ssg
+flatbuffers==25.12.19
+    # via onnxruntime
+fsspec==2026.2.0
+    # via huggingface-hub
 ftfy==6.3.1
     # via typhoon-ocr
 h11==0.16.0
     # via httpcore
+hf-xet==1.4.2
+    # via huggingface-hub
 httpcore==1.0.9
     # via httpx
 httpx==0.28.1
-    # via openai
+    # via
+    #   elevenlabs
+    #   huggingface-hub
+    #   openai
+huggingface-hub==1.8.0
+    # via pythaitts
+humanfriendly==10.0
+    # via coloredlogs
 idna==3.11
     # via
     #   anyio
     #   httpx
+    #   requests
 jiter==0.13.0
     # via openai
+markdown-it-py==4.0.0
+    # via rich
+mdurl==0.1.2
+    # via markdown-it-py
+mpmath==1.3.0
+    # via sympy
+numpy==2.4.3
+    # via
+    #   onnxruntime
+    #   pythaitts
+    #   scipy
+    #   soundfile
+onnxruntime==1.23.2
+    # via
+    #   pythaitts
+    #   vachanatts
 openai==2.29.0
     # via typhoon-ocr
+packaging==26.0
+    # via
+    #   huggingface-hub
+    #   onnxruntime
 pillow==12.1.1
     # via typhoon-ocr
+protobuf==7.34.1
+    # via onnxruntime
+pycparser==3.0
+    # via cffi
 pydantic==2.12.5
-    # via openai
+    # via
+    #   elevenlabs
+    #   openai
 pydantic-core==2.41.5
-    # via pydantic
+    # via
+    #   elevenlabs
+    #   pydantic
+pygments==2.19.2
+    # via rich
 pypdf==6.9.2
     # via typhoon-ocr
+pythainlp==5.3.2
+    # via vachanatts
+pythaitts==0.4.2
+    # via -r requirements/requirements.in
+python-crfsuite==0.9.12
+    # via ssg
+pyyaml==6.0.3
+    # via huggingface-hub
+requests==2.33.0
+    # via elevenlabs
+rich==14.3.3
+    # via typer
+scipy==1.17.1
+    # via -r requirements/requirements.in
+shellingham==1.5.4
+    # via typer
 sniffio==1.3.1
     # via openai
+soundfile==0.13.1
+    # via pythaitts
+ssg==0.0.8
+    # via vachanatts
+sympy==1.14.0
+    # via onnxruntime
+termcolor==3.3.0
+    # via fire
 tqdm==4.67.3
-    # via openai
+    # via
+    #   huggingface-hub
+    #   openai
+    #   ssg
+typer==0.24.1
+    # via huggingface-hub
 typhoon-ocr==0.4.1
     # via -r requirements/requirements.in
 typing-extensions==4.15.0
     # via
     #   anyio
+    #   elevenlabs
+    #   huggingface-hub
     #   openai
     #   pydantic
     #   pydantic-core
     #   typing-inspection
 typing-inspection==0.4.2
     # via pydantic
+urllib3==2.6.3
+    # via requests
+vachanatts==0.0.7
+    # via pythaitts
 wcwidth==0.6.0
     # via ftfy
+websockets==16.0
+    # via elevenlabs
