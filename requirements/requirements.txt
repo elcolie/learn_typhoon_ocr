@@ -70,6 +70,7 @@ mpmath==1.3.0
 numpy==2.4.3
     # via
     #   onnxruntime
+    #   opencv-python
     #   pythaitts
     #   scipy
     #   soundfile
@@ -79,6 +80,8 @@ onnxruntime==1.23.2
     #   vachanatts
 openai==2.29.0
     # via typhoon-ocr
+opencv-python==4.13.0.92
+    # via -r requirements/requirements.in
 packaging==26.0
     # via
     #   huggingface-hub
