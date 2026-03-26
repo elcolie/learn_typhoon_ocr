@@ -4,9 +4,9 @@ from pythaitts import TTS
 
 tts = TTS()
 
-# Works
+# Not works
 # # วิธีที่ 1: บันทึกเป็นไฟล์ แล้วเล่นจากไฟล์
-# file = tts.tts("ภาษาไทย ง่าย มาก มาก", filename="cat.wav")
+# file = tts.tts("เห็นว่าเป็นคนจีนไปแดกข้าวร้านดังในจังหวัดแต่ไม่มีที่จอดเลยขับเข้าไปจอดในบ้านคนอื่นโดยไม่ได้ขออนุญาต  เจ้าของบ้านกำลังจะออกไปทำงานมาเห็นตอนแรกถามทางร้าน ร้านบอกไม่ใช่ของรถลูกค้าเจ้าของบ้านเลยล็อคบ้าน ละออกไปทำงานแม่งเลย ตอนหลังร้านถึงโทรมาบอกว่ารถลูกค้า", filename="cat.wav")
 # data, samplerate = sf.read(file)
 # print(f"เล่นจากไฟล์: {file}")
 # sd.play(data, samplerate)
@@ -15,16 +15,16 @@ tts = TTS()
 # Works female sound
 # Use VachanaTTS (default voices: th_f_1, th_m_1, th_f_2, th_m_2)
 tts = TTS(pretrained="vachana")
-file = tts.tts("ขุนนางชราตายปริศนาคาบ้านพัก", speaker_idx="th_f_1", filename="vachanatts.wav")
+file = tts.tts("เจ้าของบ้านกำลังจะออกไปทำงานมาเห็นตอนแรกถามทางร้าน ร้านบอกไม่ใช่ของรถลูกค้าเจ้าของบ้านเลยล็อคบ้าน ละออกไปทำงานแม่งเลย ตอนหลังร้านถึงโทรมาบอกว่ารถลูกค้า", speaker_idx="th_f_1", filename="vachanatts.wav")
 data, samplerate = sf.read(file)
 print(f"เล่นจากไฟล์: {file}")
 sd.play(data, samplerate)
 sd.wait()  # รอจนเล่นเสร็จ
 
-# Works
+# Not works
 # Use Lunarlist ONNX (default)
 # tts = TTS(pretrained="lunarlist_onnx")
-# file = tts.tts("ภาษาไทย ง่าย มาก", filename="lunarlist.wav")
+# file = tts.tts("เจ้าของบ้านกำลังจะออกไปทำงานมาเห็นตอนแรกถามทางร้าน ร้านบอกไม่ใช่ของรถลูกค้าเจ้าของบ้านเลยล็อคบ้าน ละออกไปทำงานแม่งเลย ตอนหลังร้านถึงโทรมาบอกว่ารถลูกค้า", filename="lunarlist.wav")
 # data, samplerate = sf.read(file)
 # print(f"เล่นจากไฟล์: {file}")
 # sd.play(data, samplerate)
